@@ -1,0 +1,291 @@
+:root {
+    --color-1: #06141B;
+    --color-2: #11212D;
+    --color-3: #253745;
+    --color-4: #4A5C8A;
+    --color-5: #9BA8AB;
+    --color-6: #CCD0CF;
+    --accent: #6B8EBF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, var(--color-1) 0%, var(--color-2) 100%);
+    color: var(--color-6);
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--color-6);
+    font-weight: 600;
+    margin-bottom: 1rem;
+    letter-spacing: 0.5px;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+}
+
+.container {
+    margin-top: 30px;
+    max-width: 1200px;
+}
+
+.card {
+    background-color: var(--color-2);
+    border: 1px solid var(--color-3);
+    border-radius: 15px;
+    color: var(--color-6);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 48px rgba(74, 92, 138, 0.2);
+}
+
+.form-control,
+.form-select {
+    background-color: var(--color-3);
+    border: 2px solid var(--color-4);
+    color: var(--color-6);
+    border-radius: 8px;
+    transition: all 0.3s;
+    font-size: 1rem;
+}
+
+.form-control::placeholder {
+    color: var(--color-5);
+    opacity: 0.7;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: var(--color-3);
+    color: var(--color-6);
+    border-color: var(--accent);
+    box-shadow: 0 0 12px rgba(107, 142, 191, 0.4);
+    outline: none;
+}
+
+.form-label {
+    color: var(--color-5);
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.btn {
+    font-weight: 600;
+    padding: 10px 24px;
+    border-radius: 8px;
+    transition: all 0.3s;
+    border: none;
+}
+
+.btn-primary {
+    background-color: var(--accent);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #5a7dad;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(107, 142, 191, 0.3);
+}
+
+.btn-success {
+    background-color: #6BB9A5;
+    color: white;
+}
+
+.btn-success:hover {
+    background-color: #5a9d91;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(107, 185, 165, 0.3);
+}
+
+.btn-danger {
+    background-color: #D96B6B;
+    color: white;
+}
+
+.btn-danger:hover {
+    background-color: #c25555;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(217, 107, 107, 0.3);
+}
+
+.btn-light {
+    background-color: var(--color-6);
+    color: var(--color-1);
+    font-weight: 600;
+}
+
+.btn-light:hover {
+    background-color: #e8eceb;
+    transform: translateY(-2px);
+}
+
+.navbar {
+    background: linear-gradient(90deg, var(--color-2) 0%, var(--color-3) 100%) !important;
+    border-bottom: 2px solid var(--accent);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-6) !important;
+    letter-spacing: 1px;
+}
+
+table {
+    color: var(--color-6);
+}
+
+.table-bordered {
+    border-color: var(--color-3);
+}
+
+.table-bordered thead {
+    background-color: var(--color-3);
+    border-bottom: 2px solid var(--accent);
+}
+
+.table-bordered th {
+    color: var(--color-6);
+    font-weight: 600;
+    border-color: var(--color-3);
+}
+
+.table-bordered td {
+    border-color: var(--color-3);
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(74, 92, 138, 0.1);
+}
+
+.table-striped tbody tr:hover {
+    background-color: rgba(107, 142, 191, 0.15);
+}
+
+hr {
+    border-color: var(--color-3);
+    margin: 2rem 0;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.mt-5 {
+    margin-top: 3rem;
+}
+
+.mb-4 {
+    margin-bottom: 1.5rem;
+}
+
+.p-4 {
+    padding: 1.5rem;
+}
+
+input[type="date"],
+input[type="time"],
+input[type="number"],
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+    width: 100%;
+}
+
+.table{
+    color: var(--color-6);
+}
+
+.table thead{
+    background-color: var(--color-2);
+}
+
+.table tbody tr{
+    background-color: var(--color-3);
+}
+
+.table tbody tr:hover{
+    background-color: var(--color-4);
+}
+
+.navbar{
+    background-color: var(--color-2) !important;
+}
+
+.btn-primary{
+    background-color: var(--color-4);
+    border: none;
+}
+
+.btn-primary:hover{
+    background-color: var(--color-3);
+}
+
+.btn-success{
+    background-color: var(--color-5);
+    color: var(--color-1);
+    border: none;
+}
+
+.btn-success:hover{
+    background-color: var(--color-6);
+    color: var(--color-1);
+}
+
+.btn-danger{
+    background-color: #7a2f2f;
+    border: none;
+}
+
+.btn-danger:hover{
+    background-color: #5f2323;
+}
+
+form{
+    background-color: var(--color-2);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.3);
+}
+
+table{
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+a{
+    text-decoration: none;
+}
+
+::-webkit-scrollbar{
+    width: 10px;
+}
+
+::-webkit-scrollbar-track{
+    background: var(--color-1);
+}
+
+::-webkit-scrollbar-thumb{
+    background: var(--color-4);
+    border-radius: 10px;
+}
